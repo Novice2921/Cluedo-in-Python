@@ -19,6 +19,13 @@ This program replicates the well known Cluedo game which comes under the categor
     . <environment_name>/bin/activate . 
     (Keep in mind, for the second command, there is a dot with a space and then the rest of the command)
 
+    - Once python environment is created and activated, you can import the github repository (this step can be done before creating a python environment too) with this command: 
+    git clone https://github.com/Novice2921/Cluedo-in-Python.git
+
+    - Once cloned, you need to go inside the directory as follows: cd Cluedo-in-Python
+
+    - And then time to run the python file and play Cluedo: python3 Cluedo_Game.py
+
 ### 2. In Windows environment
     - The first thing is to make sure that you have git installed in your windows device if it isnt. If you have git, then you can go into command prompt and write 
     git --version
@@ -40,6 +47,13 @@ This program replicates the well known Cluedo game which comes under the categor
     
     python -m venv <environment_name> <- This is the name of your virtual environment.
     You can activate the environment by this command: <environment_name>\Scripts\activate.bat
+
+    - Once python environment is created and activated, you can import the github repository (this step can be done before creating a python environment too) with this command: 
+    git clone https://github.com/Novice2921/Cluedo-in-Python.git
+
+    - Once cloned, you need to go inside the directory as follows: cd Cluedo-in-Python
+
+    - And then time to run the python file and play Cluedo: python3 Cluedo_Game.py
 
 ## Methods
 At the top of the program (below the "import random" statement), the first method is the start_game(players, keys) method that basically gets the setup of the game by doing the following:
